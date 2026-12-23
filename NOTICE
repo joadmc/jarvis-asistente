@@ -1,0 +1,23 @@
+Jarvis v21 incluye partes adaptadas de OpenUltron
+(c) 2026 Nitish, https://github.com/codeWithNitish01/OpenUltron
+derivado de OpenJarvis (c) The OpenJarvis Authors, ambos bajo la Licencia Apache 2.0
+(https://www.apache.org/licenses/LICENSE-2.0). Se modificaron para Linux Mint.
+Modelo de reconocimiento de voz: WeSpeaker ResNet34 (VoxCeleb), CC BY 4.0.
+
+Jarvis v25 incluye ideas adaptadas y reescritas de OpenJarvis
+(c) 2026 OpenJarvis Contributors (Stanford), https://github.com/open-jarvis/OpenJarvis
+Licencia Apache 2.0: LoopGuard (freno anti-bucles), FactExtractor (memoria) y Morning Digest (resumen).
+Voz: modelo Kokoro-82M (hexgrad, Apache 2.0) con kokoro-onnx (thewh1teagle, MIT).
+
+Jarvis v26 incluye código adaptado de:
+- GLaDOS, MIT License, Copyright (c) 2022 David Ng, https://github.com/dnhkng/GLaDOS
+  (clip_interrupted_sentence y la idea de voz interrumpible).
+- Self-Operating Computer, MIT License, Copyright (c) 2023 OthersideAI,
+  https://github.com/OthersideAI/self-operating-computer (get_text_element y get_text_coordinates, clic por OCR).
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
+following conditions: The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+Lector OCR: Tesseract (Apache 2.0), instalado desde los repositorios de Linux Mint.
